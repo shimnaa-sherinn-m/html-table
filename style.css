@@ -1,0 +1,58 @@
+table{
+    background-color: yellowgreen;
+    width: 90%;
+    color: aliceblue;
+    text-align: center;
+    height:400px ;
+    border: 5px solid white;
+    border-collapse: collapse;
+}
+th{
+    color: black;
+    font-size: 50px;
+}
+.lunch{
+    background-color: whitesmoke;
+    color: red;
+    font-size: 22px;
+}
+#library{
+    background-color: white;
+    color:black;
+}
+.timetable{
+    color: black;
+    border: 200px;
+}
+#lab{
+    color: white;
+    background-color: black;
+}
+.lab{
+    color: white;
+    background-color: black;
+}
+.eng{
+    color: red;
+    background-color: black;
+}
+.mat{
+    color: blue;
+    background-color: black;
+}
+.phy{
+    color: green;
+    background-color: black;
+}
+.che{
+    color: yellow;
+    background-color: black;
+}
+.ml{
+    color: purple;
+    background-color: black;
+}
+
+
+
+
